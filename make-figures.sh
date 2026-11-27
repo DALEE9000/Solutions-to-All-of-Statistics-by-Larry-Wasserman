@@ -3,7 +3,7 @@
 #
 # Why this is needed: pdftex.def converts EPS on the fly by shelling out to
 # epstopdf, but the documents live one level below the images (allofstats/ and
-# allofstatschap1..8/ vs chap1..chap8/), so the conversion has to be written to
+# ch1..ch8/ vs chap1..chap8/), so the conversion has to be written to
 # "../chapN/". Under restricted \write18 -- the default -- writing outside the
 # current directory is refused, so the conversion silently fails and the figures
 # come out as draft boxes. Running epstopdf ourselves has no such restriction.
